@@ -1,16 +1,22 @@
-## Hi there 👋
+Привет, я Илья 👋
 
-<!--
-**noname1579/noname1579** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Frontend-разработчик с фокусом на React, Next.js и TypeScript. 
+Разрабатываю B2B-инструменты и веб-приложения с нуля: от базы данных до интерфейса.
 
-Here are some ideas to get you started:
+🛠 Мой стек:
+<p>
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" />
+  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" />
+  <img src="https://img.shields.io/badge/Prisma-3982CE?style=for-the-badge&logo=Prisma&logoColor=white" />
+  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" />
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### 🚀 Мои ключевые проекты:
+*   **[CRM для шиномонтажа](ссылка)** — Реальный B2B-продукт. Автоматизация записи и учёта. (Внедрён и используется).
+*   **[PromptCheck](ссылка)** — Сервис для анализа и проверки промптов.
+*   **[Smart Finance](ссылка)** — Приложение для управления личными финансами.
+
+#### 📫 Как со мной связаться:
+[Telegram](ссылка) | [Резюме](ссылка) | [Email](mailto:твой@email.com)
