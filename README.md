@@ -14,7 +14,6 @@
 </p>
 
 #### 🚀 Мои ключевые проекты:
-*   **[CRM для шиномонтажа](https://github.com/noname1579/crm-shinomontazh)** — Реальный B2B-продукт. Автоматизация записи и учёта. (Внедрён и используется).
 *   **[PromptCheck](https://github.com/noname1579/promptchek)** — Сервис для анализа и проверки промптов.
 *   **[Smart Finance](https://github.com/noname1579/smart-finance)** — Приложение для управления личными финансами.
 
